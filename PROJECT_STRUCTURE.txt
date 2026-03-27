@@ -1,0 +1,370 @@
+================================================================================
+                    PROJECT STRUCTURE DIAGRAM
+================================================================================
+
+face-mask-detection/
+│
+├── 📁 CORE APPLICATION FILES
+│   ├── main.py                         ⭐ Main detection system (CLI)
+│   ├── gui_app.py                      ⭐ GUI application with Tkinter
+│   ├── train_model.py                  ⭐ CNN model training script
+│   ├── utils.py                        ⭐ Helper classes and functions
+│   └── config.py                       ⚙️  Configuration settings
+│
+├── 📁 UTILITY SCRIPTS
+│   ├── test_system.py                  🧪 System diagnostics
+│   ├── visualize_results.py            📊 Analytics dashboard
+│   ├── create_dataset_from_webcam.py   📷 Dataset creation tool
+│   ├── download_dataset.py             📥 Dataset download guide
+│   └── setup.py                        🔧 Automated installation
+│
+├── 📁 DOCUMENTATION (REQUIRED FOR SUBMISSION)
+│   ├── README.md                       📄 Main documentation ⭐ SUBMIT THIS
+│   ├── PROJECT_REPORT.md               📄 Project report ⭐ CONVERT TO .DOC
+│   ├── QUICKSTART.md                   📄 Quick start guide
+│   ├── INSTALLATION_GUIDE.md           📄 Installation instructions
+│   ├── PROJECT_OVERVIEW.md             📄 Technical architecture
+│   ├── EXAMPLES.md                     📄 Usage examples
+│   ├── PROJECT_SUMMARY.txt             📄 Project summary
+│   ├── START_HERE.txt                  📄 Getting started
+│   ├── SUBMISSION_CHECKLIST.md         📄 Submission guidelines
+│   ├── SUBMISSION_TEMPLATE.txt         📄 VITyarthi templates
+│   ├── HOW_TO_SUBMIT.txt               📄 Submission guide
+│   └── FINAL_DELIVERY_SUMMARY.txt      📄 Delivery summary
+│
+├── 📁 CONFIGURATION
+│   ├── requirements.txt                📋 Python dependencies
+│   └── .gitignore                      🚫 Git ignore rules
+│
+├── 📁 DATA DIRECTORIES
+│   ├── dataset/
+│   │   ├── with_mask/                  🎭 Training images with masks
+│   │   │   └── .gitkeep
+│   │   └── without_mask/               😷 Training images without masks
+│   │       └── .gitkeep
+│   │
+│   └── model/                          🧠 Saved trained model (generated)
+│       └── .gitkeep
+│
+└── 📁 GENERATED FILES (after running)
+    ├── attendance_log.csv              📊 Detection logs
+    ├── model/mask_detector.h5          🧠 Trained model
+    ├── model/training_history.png      📈 Training plots
+    └── detection_analysis.png          📊 Analytics report
+
+================================================================================
+FILE DESCRIPTIONS
+================================================================================
+
+CORE APPLICATION:
+─────────────────
+
+main.py (180 lines)
+├── Purpose: Real-time face mask detection (CLI)
+├── Features: Webcam processing, detection, logging, alerts
+├── Usage: python main.py
+└── Controls: Q (quit), S (summary)
+
+gui_app.py (280 lines)
+├── Purpose: GUI application with Tkinter
+├── Features: Visual interface, live stats, controls
+├── Usage: python gui_app.py
+└── Components: Video display, statistics, buttons
+
+train_model.py (150 lines)
+├── Purpose: Train CNN model
+├── Features: Dataset loading, model training, evaluation
+├── Usage: python train_model.py
+└── Output: model/mask_detector.h5
+
+utils.py (120 lines)
+├── Purpose: Helper functions and classes
+├── Classes: FaceDetector, MaskLogger
+├── Functions: draw_label, show_alert
+└── Used by: main.py, gui_app.py
+
+config.py (50 lines)
+├── Purpose: Centralized configuration
+├── Settings: Model paths, detection parameters, colors
+└── Customizable: All system settings
+
+UTILITY SCRIPTS:
+────────────────
+
+test_system.py (200 lines)
+├── Purpose: Comprehensive system diagnostics
+├── Tests: Dependencies, webcam, model, dataset
+├── Usage: python test_system.py
+└── Output: Test results and recommendations
+
+visualize_results.py (200 lines)
+├── Purpose: Generate analytics and visualizations
+├── Features: Charts, graphs, detailed reports
+├── Usage: python visualize_results.py
+└── Output: detection_analysis.png
+
+create_dataset_from_webcam.py (100 lines)
+├── Purpose: Create custom dataset from webcam
+├── Usage: python create_dataset_from_webcam.py
+├── Controls: W (with mask), N (without mask), Q (quit)
+└── Output: Images in dataset/ folders
+
+download_dataset.py (50 lines)
+├── Purpose: Guide for downloading datasets
+├── Options: Kaggle, GitHub, manual
+└── Usage: python download_dataset.py
+
+setup.py (150 lines)
+├── Purpose: Automated installation script
+├── Features: Dependency check, directory creation
+├── Usage: python setup.py
+└── Interactive: Prompts for installation
+
+DOCUMENTATION:
+──────────────
+
+README.md (~200 lines) ⭐ REQUIRED FOR SUBMISSION
+├── Content: Complete project documentation
+├── Sections: Overview, installation, usage, features
+├── Size: ~15KB (well under 512KB limit)
+└── Format: Markdown
+
+PROJECT_REPORT.md (~500 lines) ⭐ CONVERT TO .DOC
+├── Content: Comprehensive project report
+├── Sections: 13 major sections
+├── Size: ~50KB (will be ~300KB as .docx)
+└── Format: Markdown → Convert to .doc/.docx
+
+QUICKSTART.md (~100 lines)
+├── Content: Quick start guide
+└── Purpose: Fast setup instructions
+
+INSTALLATION_GUIDE.md (~150 lines)
+├── Content: Detailed installation steps
+└── Purpose: Troubleshooting and platform-specific help
+
+PROJECT_OVERVIEW.md (~300 lines)
+├── Content: Technical architecture and design
+└── Purpose: Deep dive into system design
+
+EXAMPLES.md (~250 lines)
+├── Content: Usage examples and workflows
+└── Purpose: Practical usage scenarios
+
+PROJECT_SUMMARY.txt (~200 lines)
+├── Content: Project summary and statistics
+└── Purpose: Quick overview
+
+START_HERE.txt (~100 lines)
+├── Content: Getting started guide
+└── Purpose: First-time user orientation
+
+SUBMISSION_CHECKLIST.md (~200 lines)
+├── Content: Detailed submission checklist
+└── Purpose: Ensure complete submission
+
+SUBMISSION_TEMPLATE.txt (~150 lines)
+├── Content: VITyarthi submission templates
+└── Purpose: Copy-paste ready descriptions
+
+HOW_TO_SUBMIT.txt (~200 lines)
+├── Content: Step-by-step submission guide
+└── Purpose: Complete submission walkthrough
+
+FINAL_DELIVERY_SUMMARY.txt (~150 lines)
+├── Content: Final delivery summary
+└── Purpose: Project completion overview
+
+================================================================================
+DATA FLOW DIAGRAM
+================================================================================
+
+┌─────────────┐
+│   Webcam    │
+└──────┬──────┘
+       │ Video Stream
+       ▼
+┌─────────────────────┐
+│  Face Detection     │ ← utils.py (FaceDetector)
+│  (Haar Cascade)     │
+└──────┬──────────────┘
+       │ Face Regions
+       ▼
+┌─────────────────────┐
+│  Preprocessing      │ ← Resize, Normalize
+│  (128x128, [0,1])   │
+└──────┬──────────────┘
+       │ Processed Images
+       ▼
+┌─────────────────────┐
+│  CNN Model          │ ← model/mask_detector.h5
+│  Classification     │
+└──────┬──────────────┘
+       │ Predictions
+       ▼
+┌─────────────────────┐
+│  Person Tracking    │ ← main.py (tracking algorithm)
+│  & ID Assignment    │
+└──────┬──────────────┘
+       │ Person IDs + Status
+       ▼
+┌─────────────────────┐
+│  Logging            │ ← utils.py (MaskLogger)
+│  (CSV + Duplicate   │
+│   Prevention)       │
+└──────┬──────────────┘
+       │ Logs
+       ▼
+┌─────────────────────┐
+│  Display & Alerts   │ ← Video + Bounding Boxes
+│                     │
+└─────────────────────┘
+
+================================================================================
+COMPONENT INTERACTION
+================================================================================
+
+main.py
+  ├── Uses: utils.py (FaceDetector, MaskLogger)
+  ├── Loads: model/mask_detector.h5
+  ├── Reads: config.py
+  ├── Writes: attendance_log.csv
+  └── Displays: Video with annotations
+
+gui_app.py
+  ├── Uses: utils.py (FaceDetector, MaskLogger)
+  ├── Loads: model/mask_detector.h5
+  ├── Reads: config.py
+  ├── Writes: attendance_log.csv
+  └── Displays: GUI with video and stats
+
+train_model.py
+  ├── Reads: dataset/with_mask/, dataset/without_mask/
+  ├── Uses: TensorFlow/Keras
+  ├── Writes: model/mask_detector.h5
+  └── Generates: model/training_history.png
+
+visualize_results.py
+  ├── Reads: attendance_log.csv
+  ├── Uses: Pandas, Matplotlib
+  └── Generates: detection_analysis.png
+
+test_system.py
+  ├── Tests: All components
+  ├── Checks: Dependencies, webcam, model, dataset
+  └── Reports: Test results
+
+================================================================================
+EXECUTION FLOW
+================================================================================
+
+TRAINING WORKFLOW:
+1. Prepare dataset (create_dataset_from_webcam.py or manual)
+2. Run train_model.py
+3. Model saved to model/mask_detector.h5
+4. Training plots saved to model/training_history.png
+
+DETECTION WORKFLOW:
+1. Run main.py or gui_app.py
+2. Webcam captures video
+3. Faces detected in each frame
+4. Each face classified (Mask/No Mask)
+5. Results logged to attendance_log.csv
+6. Video displayed with annotations
+7. Alerts shown for non-compliance
+
+ANALYTICS WORKFLOW:
+1. Run detection system (generates logs)
+2. Run visualize_results.py
+3. Reads attendance_log.csv
+4. Generates charts and reports
+5. Saves to detection_analysis.png
+
+================================================================================
+FILE DEPENDENCIES
+================================================================================
+
+main.py depends on:
+  ├── utils.py
+  ├── config.py
+  ├── model/mask_detector.h5
+  ├── cv2 (OpenCV)
+  ├── tensorflow
+  └── numpy
+
+gui_app.py depends on:
+  ├── utils.py
+  ├── config.py
+  ├── model/mask_detector.h5
+  ├── tkinter
+  ├── cv2 (OpenCV)
+  ├── tensorflow
+  ├── PIL (Pillow)
+  └── numpy
+
+train_model.py depends on:
+  ├── dataset/with_mask/
+  ├── dataset/without_mask/
+  ├── tensorflow
+  ├── cv2 (OpenCV)
+  ├── numpy
+  ├── sklearn
+  └── matplotlib
+
+utils.py depends on:
+  ├── cv2 (OpenCV)
+  ├── numpy
+  ├── pandas
+  └── datetime
+
+visualize_results.py depends on:
+  ├── attendance_log.csv
+  ├── pandas
+  └── matplotlib
+
+================================================================================
+SUBMISSION FILES
+================================================================================
+
+REQUIRED FOR VITYARTHI SUBMISSION:
+
+1. GitHub Repository URL
+   └── Contains all files listed above
+
+2. README.md
+   ├── Location: Project root
+   ├── Size: ~15KB
+   └── Format: Markdown
+
+3. PROJECT_REPORT.docx
+   ├── Source: PROJECT_REPORT.md
+   ├── Size: ~300KB (after conversion)
+   └── Format: .doc or .docx
+
+================================================================================
+QUICK REFERENCE
+================================================================================
+
+TO RUN:
+  python main.py              # CLI detection
+  python gui_app.py           # GUI detection
+  python train_model.py       # Train model
+  python test_system.py       # Run tests
+  python visualize_results.py # Generate analytics
+
+TO SETUP:
+  pip install -r requirements.txt
+  python setup.py
+
+TO CREATE DATASET:
+  python create_dataset_from_webcam.py
+
+TO SUBMIT:
+  See HOW_TO_SUBMIT.txt
+
+================================================================================
+
+This structure provides a complete, professional, and well-organized project
+ready for submission and deployment.
+
+================================================================================

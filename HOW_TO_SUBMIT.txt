@@ -1,0 +1,276 @@
+================================================================================
+                    HOW TO SUBMIT YOUR PROJECT
+================================================================================
+
+Follow these steps to submit your project on VITyarthi platform:
+
+================================================================================
+STEP 1: PREPARE YOUR GITHUB REPOSITORY
+================================================================================
+
+1. Create a GitHub account (if you don't have one)
+   Visit: https://github.com/signup
+
+2. Create a new repository
+   - Click "New Repository"
+   - Name: face-mask-detection (or your choice)
+   - Description: Smart Face Mask Detection System using Computer Vision
+   - Make it PUBLIC
+   - Don't initialize with README (we already have one)
+
+3. Push your code to GitHub
+   
+   Open terminal in your project folder and run:
+   
+   git init
+   git add .
+   git commit -m "Initial commit: Face Mask Detection System"
+   git branch -M main
+   git remote add origin https://github.com/YOUR-USERNAME/face-mask-detection.git
+   git push -u origin main
+
+4. Verify your repository
+   - Visit your repository URL
+   - Check all files are visible
+   - Test if someone else can see it (use incognito mode)
+
+5. Copy your repository URL
+   Example: https://github.com/YOUR-USERNAME/face-mask-detection
+
+================================================================================
+STEP 2: PREPARE README FILE
+================================================================================
+
+Your README.md is already complete in the repository!
+
+To submit separately (if required):
+1. Open README.md in any text editor
+2. Save a copy for upload
+3. Verify file size < 512KB (it should be fine)
+
+================================================================================
+STEP 3: CONVERT PROJECT REPORT TO .DOC FORMAT
+================================================================================
+
+METHOD 1: Using Microsoft Word
+
+1. Open Microsoft Word
+2. Open PROJECT_REPORT.md with Notepad/any text editor
+3. Copy ALL content (Ctrl+A, Ctrl+C)
+4. Paste into Word (Ctrl+V)
+5. Add your personal details at the top:
+   
+   Student Name: [Your Name]
+   Roll Number: [Your Roll Number]
+   Course: Computer Vision
+   Date: [Today's Date]
+   Repository: [Your GitHub URL]
+
+6. Format the document:
+   - Apply heading styles (Heading 1, Heading 2, etc.)
+   - Format code blocks with Courier New font
+   - Add page numbers (Insert → Page Number)
+   - Optional: Add table of contents
+
+7. Save as .doc or .docx
+   File → Save As → Choose "Word Document (.docx)"
+   Name: PROJECT_REPORT.docx
+
+8. Verify file size < 2MB
+
+METHOD 2: Using Google Docs
+
+1. Go to https://docs.google.com
+2. Create new document
+3. Open PROJECT_REPORT.md with text editor
+4. Copy all content
+5. Paste into Google Docs
+6. Add your personal details (same as above)
+7. Format the document
+8. Download as .docx
+   File → Download → Microsoft Word (.docx)
+
+METHOD 3: Using Online Converter
+
+1. Visit: https://cloudconvert.com/md-to-docx
+2. Upload PROJECT_REPORT.md
+3. Convert to .docx
+4. Download the file
+5. Open in Word/Google Docs
+6. Add your personal details
+7. Save
+
+================================================================================
+STEP 4: SUBMIT ON VITYARTHI PLATFORM
+================================================================================
+
+1. Log in to VITyarthi platform
+   Visit: [Your institution's VITyarthi URL]
+
+2. Navigate to the course
+   - Find "Computer Vision - Evaluated Course Project"
+   - Click on the assignment
+
+3. Fill in the submission form:
+
+   Field 1: Description
+   ─────────────────────
+   Write a brief description (2-3 sentences):
+   
+   Example:
+   "Smart Face Mask Detection System that uses computer vision and deep 
+   learning to detect faces in real-time and classify mask compliance. 
+   Built with OpenCV, TensorFlow/Keras, and includes GUI application, 
+   analytics dashboard, and comprehensive documentation."
+
+   Field 2: Repository Link
+   ─────────────────────────
+   Paste your GitHub repository URL:
+   https://github.com/YOUR-USERNAME/face-mask-detection
+
+   Field 3: README File
+   ────────────────────
+   Click "Upload" or drag-and-drop README.md
+   (Max 512KB - your file is well within limit)
+
+   Field 4: Project Report
+   ───────────────────────
+   Click "Upload" or drag-and-drop PROJECT_REPORT.docx
+   (Max 2MB - your file should be around 200-300KB)
+
+4. Review your submission
+   - Check all fields are filled
+   - Verify files uploaded correctly
+   - Test repository link
+
+5. Click "Submit"
+
+6. Save confirmation
+   - Take screenshot of submission confirmation
+   - Note down submission ID (if provided)
+   - Save confirmation email (if sent)
+
+================================================================================
+STEP 5: VERIFY SUBMISSION
+================================================================================
+
+After submitting, verify:
+
+1. Repository is accessible
+   - Open repository link in incognito/private browser
+   - Check if all files are visible
+   - Verify README displays correctly
+
+2. Files are uploaded
+   - Check VITyarthi shows "Submitted" status
+   - Verify file names are correct
+   - Check file sizes
+
+3. Everything is readable
+   - Download your uploaded files
+   - Open and verify content
+   - Check formatting is preserved
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "Repository not accessible"
+Solution: Make sure repository is PUBLIC, not private
+
+Problem: "File size too large"
+Solution: 
+  - For README: Remove any large images
+  - For Report: Compress images, reduce formatting
+
+Problem: "Can't convert .md to .doc"
+Solution: Use online converter or copy-paste into Word
+
+Problem: "Git commands not working"
+Solution: 
+  - Install Git: https://git-scm.com/downloads
+  - Or use GitHub Desktop: https://desktop.github.com/
+
+Problem: "Upload fails on VITyarthi"
+Solution:
+  - Check file format (.md for README, .doc/.docx for report)
+  - Verify file size limits
+  - Try different browser
+  - Clear browser cache
+
+================================================================================
+IMPORTANT REMINDERS
+================================================================================
+
+✓ Deadline: Mar 31, 2026, 11:59 PM
+✓ Repository must be PUBLIC
+✓ All three items required (Repository, README, Report)
+✓ Test everything before submitting
+✓ Keep backup of all files
+✓ Save submission confirmation
+
+================================================================================
+CHECKLIST BEFORE SUBMISSION
+================================================================================
+
+Repository:
+[ ] Created and public
+[ ] All files pushed
+[ ] Accessible in incognito mode
+[ ] URL copied
+
+README:
+[ ] Complete and clear
+[ ] In repository root
+[ ] File size < 512KB
+[ ] Ready for upload
+
+Project Report:
+[ ] Converted to .doc/.docx
+[ ] Personal details added
+[ ] Properly formatted
+[ ] File size < 2MB
+[ ] Proofread
+
+VITyarthi:
+[ ] Logged in
+[ ] Found assignment
+[ ] Description written
+[ ] Repository link pasted
+[ ] README uploaded
+[ ] Report uploaded
+[ ] Reviewed submission
+[ ] Submitted successfully
+[ ] Confirmation saved
+
+================================================================================
+NEED HELP?
+================================================================================
+
+If you face any issues:
+
+1. Check SUBMISSION_CHECKLIST.md for detailed guidance
+2. Review VITyarthi platform help section
+3. Contact course instructor/TA
+4. Check GitHub documentation: https://docs.github.com
+5. Ask classmates for help
+
+================================================================================
+FINAL TIPS
+================================================================================
+
+1. Don't wait until last minute
+2. Test your repository link before submitting
+3. Keep local backup of all files
+4. Take screenshots of submission
+5. Submit at least 1 day before deadline
+6. Double-check everything
+
+================================================================================
+
+Good luck with your submission! 🎓
+
+Your project is complete and ready to submit. Follow the steps above and 
+you'll be done in 15-20 minutes.
+
+================================================================================
